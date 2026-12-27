@@ -5,4 +5,7 @@ langchain_ollama
 langgraph
 langgraph-checkpoint-sqlite 
 aiosqlite
-
+psycopg2-binary 
+boto3
+python-dotenv
+scikit-learn
